@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Databases (If using SQLite locally)
+*.sqlite3
+
+# Static/Media
+/static/
+/media/
+.vscode/

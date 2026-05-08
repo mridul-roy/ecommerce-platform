@@ -8765,3 +8765,428 @@ INFO 2026-05-07 14:33:46,238 log "GET /static/admin/js/SelectFilter2.js HTTP/1.1
 INFO 2026-05-07 14:33:46,286 log "GET /static/admin/img/icon-info-dark.svg HTTP/1.1" 200 630
 INFO 2026-05-07 14:33:46,286 log "GET /static/admin/img/icon-yes-dark.svg HTTP/1.1" 200 558
 INFO 2026-05-07 14:33:46,350 log "GET /static/admin/img/selector-icons.svg HTTP/1.1" 200 2387
+INFO 2026-05-08 10:43:53,320 autoreload Watching for file changes with StatReloader
+INFO 2026-05-08 10:44:01,680 log "GET / HTTP/1.1" 200 12068
+INFO 2026-05-08 10:44:20,609 log "GET /admin HTTP/1.1" 301 0
+INFO 2026-05-08 10:44:20,910 log "GET /admin/ HTTP/1.1" 200 18060
+INFO 2026-05-08 10:44:21,032 log "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2026-05-08 10:44:21,033 log "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2026-05-08 10:44:21,033 log "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2026-05-08 10:44:21,033 log "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2026-05-08 10:44:21,039 log "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2026-05-08 10:44:21,191 log "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2026-05-08 10:44:21,195 log "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2026-05-08 10:44:21,219 log "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2026-05-08 10:44:21,237 log "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 593
+WARNING 2026-05-08 10:44:21,474 log Not Found: /favicon.ico
+WARNING 2026-05-08 10:44:21,478 log "GET /favicon.ico HTTP/1.1" 404 2208
+INFO 2026-05-08 10:44:35,091 log "GET /admin/cart/cart/add/ HTTP/1.1" 200 26873
+INFO 2026-05-08 10:44:35,163 log "GET /static/admin/css/forms.css HTTP/1.1" 304 0
+INFO 2026-05-08 10:44:35,194 log "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2026-05-08 10:44:35,221 log "GET /static/admin/css/widgets.css HTTP/1.1" 200 11811
+INFO 2026-05-08 10:44:35,225 log "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2026-05-08 10:44:35,238 log "GET /static/admin/js/inlines.js HTTP/1.1" 200 15628
+INFO 2026-05-08 10:44:35,245 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-08 10:44:35,247 log "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2026-05-08 10:44:35,281 log "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2026-05-08 10:44:35,289 log "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2026-05-08 10:44:35,298 log "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2026-05-08 10:44:35,301 log "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2026-05-08 10:44:35,314 log "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2026-05-08 10:44:35,325 log "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 304 0
+INFO 2026-05-08 10:44:35,362 log "GET /static/admin/img/icon-unknown.svg HTTP/1.1" 200 806
+INFO 2026-05-08 10:44:35,369 log "GET /static/admin/js/change_form.js HTTP/1.1" 304 0
+INFO 2026-05-08 10:44:35,460 log "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2026-05-08 10:44:49,444 log "GET /static/admin/img/inline-delete.svg HTTP/1.1" 200 651
+INFO 2026-05-08 10:44:55,073 log "GET /admin/products/productvariant/add/?_to_field=id&_popup=1 HTTP/1.1" 200 15782
+INFO 2026-05-08 10:44:55,130 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-08 10:45:08,857 log "GET /admin/products/productvariant/add/?_to_field=id&_popup=1 HTTP/1.1" 200 15782
+INFO 2026-05-08 10:45:08,910 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-08 10:46:16,344 log "POST /admin/products/productvariant/add/?_to_field=id&_popup=1 HTTP/1.1" 200 358
+INFO 2026-05-08 10:46:16,409 log "GET /static/admin/js/popup_response.js HTTP/1.1" 200 532
+INFO 2026-05-08 10:46:23,747 log "POST /admin/cart/cart/add/ HTTP/1.1" 302 0
+ERROR 2026-05-08 10:46:24,287 log Internal Server Error: /admin/cart/cart/
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 684, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'cart_type'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 293, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 333, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 686, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Cart has no field named 'cart_type'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 47, in render
+    return super().render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\library.py", line 363, in render
+    _dict = self.func(*resolved_args, **resolved_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 357, in result_list
+    "results": list(results(cl)),
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 333, in results
+    yield ResultList(None, items_for_result(cl, res, None))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 324, in __init__
+    super().__init__(*items)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 221, in items_for_result
+    f, attr, value = lookup_field(field_name, result, cl.model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 302, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\apps\cart\admin.py", line 71, in cart_type
+    return format_html(
+           ^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\html.py", line 137, in format_html
+    raise TypeError("args or kwargs must be provided.")
+TypeError: args or kwargs must be provided.
+ERROR 2026-05-08 10:46:24,297 log "GET /admin/cart/cart/ HTTP/1.1" 500 418436
+INFO 2026-05-08 10:46:28,848 log "GET /admin/cart/cart/add/ HTTP/1.1" 200 26942
+ERROR 2026-05-08 10:46:34,729 log Internal Server Error: /admin/cart/cart/
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 684, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'cart_type'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 293, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 333, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 686, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Cart has no field named 'cart_type'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 47, in render
+    return super().render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\library.py", line 363, in render
+    _dict = self.func(*resolved_args, **resolved_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 357, in result_list
+    "results": list(results(cl)),
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 333, in results
+    yield ResultList(None, items_for_result(cl, res, None))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 324, in __init__
+    super().__init__(*items)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 221, in items_for_result
+    f, attr, value = lookup_field(field_name, result, cl.model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 302, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\apps\cart\admin.py", line 71, in cart_type
+    return format_html(
+           ^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\html.py", line 137, in format_html
+    raise TypeError("args or kwargs must be provided.")
+TypeError: args or kwargs must be provided.
+ERROR 2026-05-08 10:46:34,746 log "GET /admin/cart/cart/ HTTP/1.1" 500 417936
+INFO 2026-05-08 10:46:35,727 log "GET /admin/cart/cart/add/ HTTP/1.1" 200 26942
+INFO 2026-05-08 10:48:27,646 log "GET /admin/cart/wishlist/add/ HTTP/1.1" 200 22944
+INFO 2026-05-08 10:48:27,703 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-08 10:48:55,995 log "POST /admin/cart/wishlist/add/ HTTP/1.1" 302 0
+ERROR 2026-05-08 10:48:56,233 log Internal Server Error: /admin/cart/wishlist/
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 684, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'is_in_stock_badge'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 293, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 333, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 686, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Wishlist has no field named 'is_in_stock_badge'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 47, in render
+    return super().render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\library.py", line 363, in render
+    _dict = self.func(*resolved_args, **resolved_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 357, in result_list
+    "results": list(results(cl)),
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 333, in results
+    yield ResultList(None, items_for_result(cl, res, None))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 324, in __init__
+    super().__init__(*items)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 221, in items_for_result
+    f, attr, value = lookup_field(field_name, result, cl.model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 302, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\apps\cart\admin.py", line 192, in is_in_stock_badge
+    return format_html(
+           ^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\html.py", line 137, in format_html
+    raise TypeError("args or kwargs must be provided.")
+TypeError: args or kwargs must be provided.
+ERROR 2026-05-08 10:48:56,233 log "GET /admin/cart/wishlist/ HTTP/1.1" 500 419368
+INFO 2026-05-08 10:48:58,066 log "GET /admin/cart/wishlist/add/ HTTP/1.1" 200 22944
+INFO 2026-05-08 10:49:19,366 log "GET /admin/cart/savedforlater/add/ HTTP/1.1" 200 22774
+INFO 2026-05-08 10:49:19,435 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-08 10:49:33,090 log "POST /admin/cart/savedforlater/add/ HTTP/1.1" 302 0
+INFO 2026-05-08 10:49:33,151 log "GET /admin/cart/savedforlater/ HTTP/1.1" 200 19549
+INFO 2026-05-08 10:49:33,221 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-08 10:49:33,227 log "GET /static/admin/img/search.svg HTTP/1.1" 200 607
+INFO 2026-05-08 10:49:33,227 log "GET /static/admin/css/changelists.css HTTP/1.1" 200 7498
+INFO 2026-05-08 10:49:33,271 log "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2026-05-08 10:49:33,274 log "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 593
+INFO 2026-05-08 10:49:33,275 log "GET /static/admin/img/icon-yes-dark.svg HTTP/1.1" 200 558
+INFO 2026-05-08 10:49:33,291 log "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1761
+INFO 2026-05-08 10:49:42,650 log "GET /admin/cart/savedforlater/add/ HTTP/1.1" 200 22774
+INFO 2026-05-08 10:49:52,711 log "GET /admin/cart/cartitem/add/ HTTP/1.1" 200 24954
+INFO 2026-05-08 10:49:52,781 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-08 10:50:20,301 log "POST /admin/cart/cartitem/add/ HTTP/1.1" 200 25166
+INFO 2026-05-08 10:50:20,369 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-08 10:50:44,387 log "POST /admin/cart/cartitem/add/ HTTP/1.1" 200 25166
+INFO 2026-05-08 10:50:44,447 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-08 10:50:47,092 log "GET /admin/cart/cartitem/add/ HTTP/1.1" 200 24954
+INFO 2026-05-08 10:50:49,952 log "GET /admin/ HTTP/1.1" 200 19293
+INFO 2026-05-08 10:52:08,450 autoreload C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\apps\orders\models.py changed, reloading.
+INFO 2026-05-08 10:52:10,136 autoreload Watching for file changes with StatReloader

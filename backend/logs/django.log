@@ -11889,3 +11889,1311 @@ INFO 2026-05-09 21:39:54,384 log "GET /static/admin/img/icon-addlink.svg HTTP/1.
 INFO 2026-05-09 21:40:07,540 log "GET /admin/ HTTP/1.1" 200 28535
 WARNING 2026-05-09 21:40:09,006 log Not Found: /favicon.ico
 WARNING 2026-05-09 21:40:09,008 log "GET /favicon.ico HTTP/1.1" 404 2208
+INFO 2026-05-09 22:17:10,532 autoreload Watching for file changes with StatReloader
+INFO 2026-05-09 22:17:15,096 log "GET /admin/ HTTP/1.1" 200 30349
+INFO 2026-05-09 22:17:15,218 log "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2026-05-09 22:17:15,225 log "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2026-05-09 22:17:15,228 log "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2026-05-09 22:17:15,230 log "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2026-05-09 22:17:15,231 log "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2026-05-09 22:17:15,231 log "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2026-05-09 22:17:15,241 log "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2026-05-09 22:17:15,270 log "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2026-05-09 22:17:15,270 log "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2026-05-09 22:17:17,396 log "GET /admin/ HTTP/1.1" 200 30349
+WARNING 2026-05-09 22:17:51,010 log Not Found: /api
+WARNING 2026-05-09 22:17:51,011 log "GET /api HTTP/1.1" 404 2675
+WARNING 2026-05-09 22:18:03,478 log Not Found: /api/auth
+WARNING 2026-05-09 22:18:03,479 log "GET /api/auth HTTP/1.1" 404 2690
+WARNING 2026-05-09 22:18:07,840 log Not Found: /api/auth
+WARNING 2026-05-09 22:18:07,841 log "GET /api/auth HTTP/1.1" 404 2690
+INFO 2026-05-09 22:18:38,207 log "GET /api/auth/register HTTP/1.1" 301 0
+WARNING 2026-05-09 22:18:38,579 log Method Not Allowed: /api/auth/register/
+WARNING 2026-05-09 22:18:38,580 log "GET /api/auth/register/ HTTP/1.1" 405 5644
+INFO 2026-05-09 22:18:38,888 log "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2026-05-09 22:18:38,893 log "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2026-05-09 22:18:38,893 log "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2026-05-09 22:18:38,906 log "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2026-05-09 22:18:38,971 log "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2026-05-09 22:18:38,974 log "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2026-05-09 22:18:38,976 log "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2026-05-09 22:18:39,001 log "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2026-05-09 22:18:39,006 log "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2026-05-09 22:18:39,021 log "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2026-05-09 22:18:39,022 log "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2026-05-09 22:18:39,076 log "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+WARNING 2026-05-09 22:18:58,359 log Method Not Allowed: /api/auth/login/
+WARNING 2026-05-09 22:18:58,360 log "GET /api/auth/login/ HTTP/1.1" 405 5616
+INFO 2026-05-09 22:19:26,088 log "GET /api/auth/profile HTTP/1.1" 301 0
+WARNING 2026-05-09 22:19:26,099 log Unauthorized: /api/auth/profile/
+WARNING 2026-05-09 22:19:26,101 log "GET /api/auth/profile/ HTTP/1.1" 401 5073
+INFO 2026-05-09 22:19:48,676 log "GET /api/auth/addresses HTTP/1.1" 301 0
+WARNING 2026-05-09 22:19:48,693 log Unauthorized: /api/auth/addresses/
+WARNING 2026-05-09 22:19:48,694 log "GET /api/auth/addresses/ HTTP/1.1" 401 5114
+INFO 2026-05-09 23:25:25,541 autoreload Watching for file changes with StatReloader
+INFO 2026-05-09 23:31:48,263 log "GET /admin/ HTTP/1.1" 200 30349
+INFO 2026-05-09 23:38:51,166 log "GET /api/auth/login HTTP/1.1" 301 0
+WARNING 2026-05-09 23:38:51,461 log Method Not Allowed: /api/auth/login/
+WARNING 2026-05-09 23:38:51,464 log "GET /api/auth/login/ HTTP/1.1" 405 5616
+INFO 2026-05-09 23:38:55,472 log "OPTIONS /api/auth/login/ HTTP/1.1" 200 5933
+WARNING 2026-05-09 23:39:18,112 log Not Found: /api/auth/
+WARNING 2026-05-09 23:39:18,113 log "GET /api/auth/ HTTP/1.1" 404 5031
+INFO 2026-05-09 23:41:00,542 log "GET /api/auth/register HTTP/1.1" 301 0
+WARNING 2026-05-09 23:41:00,556 log Method Not Allowed: /api/auth/register/
+WARNING 2026-05-09 23:41:00,557 log "GET /api/auth/register/ HTTP/1.1" 405 40
+WARNING 2026-05-09 23:41:22,452 log Method Not Allowed: /api/auth/register/
+WARNING 2026-05-09 23:41:22,453 log "GET /api/auth/register/ HTTP/1.1" 405 40
+WARNING 2026-05-09 23:47:40,397 log Bad Request: /api/auth/register/
+WARNING 2026-05-09 23:47:40,398 log "POST /api/auth/register/ HTTP/1.1" 400 108
+INFO 2026-05-09 23:48:30,714 log "POST /api/auth/register/ HTTP/1.1" 201 814
+ERROR 2026-05-09 23:49:56,140 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-09 23:49:56,156 log "POST /api/auth/login HTTP/1.1" 500 86574
+ERROR 2026-05-09 23:50:51,328 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-09 23:50:51,330 log "POST /api/auth/login HTTP/1.1" 500 86574
+WARNING 2026-05-09 23:51:09,850 log Not Found: /api/users/login
+WARNING 2026-05-09 23:51:09,852 log "POST /api/users/login HTTP/1.1" 404 2712
+WARNING 2026-05-09 23:51:40,823 log Method Not Allowed: /api/auth/login/
+WARNING 2026-05-09 23:51:40,824 log "GET /api/auth/login/ HTTP/1.1" 405 5616
+WARNING 2026-05-09 23:52:03,723 log Not Found: /api/users/login/
+WARNING 2026-05-09 23:52:03,724 log "GET /api/users/login/ HTTP/1.1" 404 2714
+ERROR 2026-05-09 23:52:34,185 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-09 23:52:34,188 log "POST /api/auth/login HTTP/1.1" 500 86574
+INFO 2026-05-09 23:55:43,378 log "POST /api/auth/login/ HTTP/1.1" 200 828
+WARNING 2026-05-09 23:56:51,434 log Method Not Allowed: /api/auth/token/refresh/
+WARNING 2026-05-09 23:56:51,436 log "GET /api/auth/token/refresh/ HTTP/1.1" 405 5707
+INFO 2026-05-09 23:57:42,818 log "POST /api/auth/token/refresh/ HTTP/1.1" 200 269
+ERROR 2026-05-09 23:59:31,201 log Internal Server Error: /api/auth/logout
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/logout/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-09 23:59:31,203 log "POST /api/auth/logout HTTP/1.1" 500 86739
+ERROR 2026-05-10 00:00:10,744 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 00:00:10,749 log "POST /api/auth/login HTTP/1.1" 500 86722
+ERROR 2026-05-10 00:01:03,479 log Internal Server Error: /api/auth/logout
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/logout/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 00:01:03,481 log "POST /api/auth/logout HTTP/1.1" 500 86738
+INFO 2026-05-10 00:01:41,441 log "POST /api/auth/logout/ HTTP/1.1" 200 53
+WARNING 2026-05-10 00:02:17,775 log Not Found: /api/auth/logout/profile/
+WARNING 2026-05-10 00:02:17,776 log "GET /api/auth/logout/profile/ HTTP/1.1" 404 5076
+WARNING 2026-05-10 00:04:06,144 log Not Found: /api/auth/logout/login
+WARNING 2026-05-10 00:04:06,146 log "POST /api/auth/logout/login HTTP/1.1" 404 5068
+ERROR 2026-05-10 00:04:18,196 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 00:04:18,201 log "POST /api/auth/login HTTP/1.1" 500 86722
+ERROR 2026-05-10 00:04:43,272 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 00:04:43,275 log "POST /api/auth/login HTTP/1.1" 500 86722
+ERROR 2026-05-10 00:04:55,431 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 00:04:55,434 log "POST /api/auth/login HTTP/1.1" 500 86574
+ERROR 2026-05-10 00:05:07,953 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 00:05:07,955 log "POST /api/auth/login HTTP/1.1" 500 86574
+ERROR 2026-05-10 00:05:29,023 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 00:05:29,026 log "POST /api/auth/login HTTP/1.1" 500 86574
+INFO 2026-05-10 00:05:52,237 autoreload Watching for file changes with StatReloader
+ERROR 2026-05-10 00:05:58,539 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 00:05:58,543 log "POST /api/auth/login HTTP/1.1" 500 86574
+INFO 2026-05-10 00:06:23,124 log "POST /api/auth/login/ HTTP/1.1" 200 828
+INFO 2026-05-10 00:07:18,613 log "GET /api/auth/profile HTTP/1.1" 301 0
+WARNING 2026-05-10 00:07:18,620 log Unauthorized: /api/auth/profile/
+WARNING 2026-05-10 00:07:18,621 log "GET /api/auth/profile/ HTTP/1.1" 401 58
+INFO 2026-05-10 00:07:36,740 log "GET /api/auth/profile HTTP/1.1" 301 0
+WARNING 2026-05-10 00:07:36,744 log Unauthorized: /api/auth/profile/
+WARNING 2026-05-10 00:07:36,745 log "GET /api/auth/profile/ HTTP/1.1" 401 58
+INFO 2026-05-10 00:09:05,151 log "GET /api/auth/profile HTTP/1.1" 301 0
+INFO 2026-05-10 00:09:05,170 log "GET /api/auth/profile/ HTTP/1.1" 200 297
+INFO 2026-05-10 00:17:29,571 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 08:21:05,560 autoreload Watching for file changes with StatReloader
+WARNING 2026-05-10 08:21:29,721 log Not Found: /api/auth/
+WARNING 2026-05-10 08:21:29,722 log "GET /api/auth/ HTTP/1.1" 404 5031
+WARNING 2026-05-10 08:21:30,240 log Not Found: /favicon.ico
+WARNING 2026-05-10 08:21:30,241 log "GET /favicon.ico HTTP/1.1" 404 2699
+INFO 2026-05-10 09:47:17,932 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 09:47:42,909 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 09:48:01,898 autoreload C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\config\urls.py changed, reloading.
+INFO 2026-05-10 09:48:03,215 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 09:48:18,721 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 10:04:45,864 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 13:48:08,374 autoreload Watching for file changes with StatReloader
+WARNING 2026-05-10 13:48:25,236 log Not Found: /
+WARNING 2026-05-10 13:48:25,236 log "GET / HTTP/1.1" 404 2648
+INFO 2026-05-10 13:48:33,125 log "GET /admin HTTP/1.1" 301 0
+INFO 2026-05-10 13:48:33,249 log "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-05-10 13:48:33,698 log "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4088
+INFO 2026-05-10 13:48:34,123 log "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2026-05-10 13:48:34,131 log "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2026-05-10 13:48:34,140 log "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 3538
+INFO 2026-05-10 13:48:34,146 log "GET /static/admin/css/responsive.css HTTP/1.1" 200 16273
+INFO 2026-05-10 13:48:34,149 log "GET /static/admin/css/base.css HTTP/1.1" 200 23100
+INFO 2026-05-10 13:48:34,282 log "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2026-05-10 13:48:34,284 log "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+WARNING 2026-05-10 13:48:34,520 log Not Found: /favicon.ico
+WARNING 2026-05-10 13:48:34,522 log "GET /favicon.ico HTTP/1.1" 404 2699
+INFO 2026-05-10 13:48:52,997 log "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2026-05-10 13:48:53,082 log "GET /admin/ HTTP/1.1" 200 26451
+INFO 2026-05-10 13:48:53,157 log "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2026-05-10 13:48:53,189 log "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 978
+INFO 2026-05-10 13:48:53,190 log "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 593
+INFO 2026-05-10 15:42:19,279 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 15:44:23,833 log "GET /api/auth/profile HTTP/1.1" 301 0
+WARNING 2026-05-10 15:44:23,922 log Unauthorized: /api/auth/profile/
+WARNING 2026-05-10 15:44:23,924 log "GET /api/auth/profile/ HTTP/1.1" 401 172
+WARNING 2026-05-10 15:44:41,208 log Unauthorized: /api/auth/register/
+WARNING 2026-05-10 15:44:41,209 log "POST /api/auth/register/ HTTP/1.1" 401 172
+WARNING 2026-05-10 15:47:36,617 log Unauthorized: /api/auth/register/
+WARNING 2026-05-10 15:47:36,618 log "POST /api/auth/register/ HTTP/1.1" 401 172
+WARNING 2026-05-10 15:47:50,308 log Unauthorized: /api/auth/register/
+WARNING 2026-05-10 15:47:50,309 log "POST /api/auth/register/ HTTP/1.1" 401 172
+WARNING 2026-05-10 15:48:05,432 log Unauthorized: /api/auth/register/
+WARNING 2026-05-10 15:48:05,433 log "POST /api/auth/register/ HTTP/1.1" 401 172
+WARNING 2026-05-10 15:48:17,365 log Unauthorized: /api/auth/register/
+WARNING 2026-05-10 15:48:17,366 log "POST /api/auth/register/ HTTP/1.1" 401 172
+WARNING 2026-05-10 15:48:33,886 log Not Found: /api/auth/registers
+WARNING 2026-05-10 15:48:33,886 log "POST /api/auth/registers HTTP/1.1" 404 5059
+WARNING 2026-05-10 15:48:40,129 log Unauthorized: /api/auth/register/
+WARNING 2026-05-10 15:48:40,129 log "POST /api/auth/register/ HTTP/1.1" 401 172
+WARNING 2026-05-10 15:48:50,149 log Unauthorized: /api/auth/register/
+WARNING 2026-05-10 15:48:50,152 log "POST /api/auth/register/ HTTP/1.1" 401 172
+INFO 2026-05-10 15:48:57,592 log "GET /admin/ HTTP/1.1" 200 26451
+WARNING 2026-05-10 15:48:58,166 log Not Found: /favicon.ico
+WARNING 2026-05-10 15:48:58,168 log "GET /favicon.ico HTTP/1.1" 404 2699
+WARNING 2026-05-10 15:49:18,031 log Not Found: /api/auth/regidter
+WARNING 2026-05-10 15:49:18,032 log "GET /api/auth/regidter HTTP/1.1" 404 5055
+INFO 2026-05-10 15:49:25,808 log "GET /api/auth/register HTTP/1.1" 301 0
+WARNING 2026-05-10 15:49:26,184 log Method Not Allowed: /api/auth/register/
+WARNING 2026-05-10 15:49:26,185 log "GET /api/auth/register/ HTTP/1.1" 405 5644
+INFO 2026-05-10 15:49:26,590 log "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2026-05-10 15:49:26,590 log "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2026-05-10 15:49:26,596 log "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2026-05-10 15:49:26,615 log "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2026-05-10 15:49:26,662 log "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2026-05-10 15:49:26,674 log "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2026-05-10 15:49:26,685 log "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2026-05-10 15:49:26,698 log "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2026-05-10 15:49:26,704 log "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2026-05-10 15:49:26,740 log "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2026-05-10 15:49:26,744 log "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2026-05-10 15:49:26,798 log "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+WARNING 2026-05-10 15:49:38,420 log Unauthorized: /api/auth/register/
+WARNING 2026-05-10 15:49:38,421 log "POST /api/auth/register/ HTTP/1.1" 401 172
+WARNING 2026-05-10 15:49:52,921 log Unauthorized: /api/auth/register/
+WARNING 2026-05-10 15:49:52,922 log "POST /api/auth/register/ HTTP/1.1" 401 172
+INFO 2026-05-10 15:50:04,372 log "POST /api/auth/register/ HTTP/1.1" 201 811
+ERROR 2026-05-10 15:51:04,087 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:51:04,094 log "POST /api/auth/login HTTP/1.1" 500 86059
+ERROR 2026-05-10 15:51:14,671 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:51:14,673 log "POST /api/auth/login HTTP/1.1" 500 86059
+ERROR 2026-05-10 15:51:59,164 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:51:59,164 log "POST /api/auth/login HTTP/1.1" 500 86207
+ERROR 2026-05-10 15:52:04,018 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:52:04,019 log "POST /api/auth/login HTTP/1.1" 500 86207
+WARNING 2026-05-10 15:52:30,144 log Method Not Allowed: /api/auth/login/
+WARNING 2026-05-10 15:52:30,144 log "GET /api/auth/login/ HTTP/1.1" 405 5616
+ERROR 2026-05-10 15:52:36,644 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:52:36,646 log "POST /api/auth/login HTTP/1.1" 500 86059
+ERROR 2026-05-10 15:52:38,266 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:52:38,275 log "POST /api/auth/login HTTP/1.1" 500 86059
+ERROR 2026-05-10 15:53:27,195 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:53:27,195 log "POST /api/auth/login HTTP/1.1" 500 86059
+ERROR 2026-05-10 15:53:28,892 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:53:28,894 log "POST /api/auth/login HTTP/1.1" 500 86059
+ERROR 2026-05-10 15:53:30,409 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:53:30,409 log "POST /api/auth/login HTTP/1.1" 500 86059
+ERROR 2026-05-10 15:53:59,410 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:53:59,413 log "POST /api/auth/login HTTP/1.1" 500 86059
+ERROR 2026-05-10 15:54:13,362 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:54:13,365 log "POST /api/auth/login HTTP/1.1" 500 86059
+INFO 2026-05-10 15:54:25,484 autoreload Watching for file changes with StatReloader
+ERROR 2026-05-10 15:54:30,002 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 15:54:30,006 log "POST /api/auth/login HTTP/1.1" 500 86059
+INFO 2026-05-10 15:55:03,354 log "POST /api/auth/login/ HTTP/1.1" 200 825
+INFO 2026-05-10 15:57:45,953 log "POST /api/auth/token/refresh/ HTTP/1.1" 200 268
+INFO 2026-05-10 15:58:22,717 log "POST /api/auth/logout/ HTTP/1.1" 200 53
+WARNING 2026-05-10 15:58:47,714 log Not Found: /api/product
+WARNING 2026-05-10 15:58:47,715 log "GET /api/product HTTP/1.1" 404 2699
+INFO 2026-05-10 15:59:35,889 autoreload C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\config\urls.py changed, reloading.
+INFO 2026-05-10 15:59:37,678 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 15:59:49,052 log "GET /api/products HTTP/1.1" 301 0
+INFO 2026-05-10 15:59:49,408 log "GET /api/products/ HTTP/1.1" 200 10358
+INFO 2026-05-10 15:59:49,644 log "GET /static/rest_framework/fonts/glyphicons-halflings-regular.woff2 HTTP/1.1" 200 18028
+WARNING 2026-05-10 15:59:58,770 log Not Found: /api/
+WARNING 2026-05-10 15:59:58,771 log "GET /api/ HTTP/1.1" 404 2834
+INFO 2026-05-10 16:00:06,799 log "GET /api/products/ HTTP/1.1" 200 10358
+INFO 2026-05-10 16:00:21,552 log "GET /api/products/brands/ HTTP/1.1" 200 5438
+INFO 2026-05-10 16:03:08,415 log "GET /api/products/brands/ HTTP/1.1" 200 36
+WARNING 2026-05-10 16:07:00,565 log Not Found: /api/login/
+WARNING 2026-05-10 16:07:00,565 log "POST /api/login/ HTTP/1.1" 404 2853
+WARNING 2026-05-10 16:07:48,850 log Not Found: /api/login/
+WARNING 2026-05-10 16:07:48,851 log "POST /api/login/ HTTP/1.1" 404 2853
+WARNING 2026-05-10 16:08:10,159 log Not Found: /api/login/
+WARNING 2026-05-10 16:08:10,160 log "POST /api/login/ HTTP/1.1" 404 2853
+INFO 2026-05-10 16:08:23,618 log "POST /api/auth/login/ HTTP/1.1" 200 816
+ERROR 2026-05-10 16:10:06,213 log Internal Server Error: /api/products/admin/products
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/products/admin/products/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 16:10:06,217 log "POST /api/products/admin/products HTTP/1.1" 500 86416
+INFO 2026-05-10 16:10:37,971 log "GET /api/products/ HTTP/1.1" 200 52
+INFO 2026-05-10 16:10:55,515 log "GET /admin/ HTTP/1.1" 200 26451
+ERROR 2026-05-10 16:11:04,193 log Internal Server Error: /admin/users/user/
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 684, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'is_verified_badge'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 293, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 333, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 686, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: User has no field named 'is_verified_badge'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 47, in render
+    return super().render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\library.py", line 363, in render
+    _dict = self.func(*resolved_args, **resolved_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 357, in result_list
+    "results": list(results(cl)),
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 333, in results
+    yield ResultList(None, items_for_result(cl, res, None))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 324, in __init__
+    super().__init__(*items)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 221, in items_for_result
+    f, attr, value = lookup_field(field_name, result, cl.model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 302, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\apps\users\admin.py", line 102, in is_verified_badge
+    return format_html(
+           ^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\html.py", line 137, in format_html
+    raise TypeError("args or kwargs must be provided.")
+TypeError: args or kwargs must be provided.
+ERROR 2026-05-10 16:11:04,206 log "GET /admin/users/user/ HTTP/1.1" 500 416852
+INFO 2026-05-10 16:11:05,338 log "GET /admin/ HTTP/1.1" 200 26451
+INFO 2026-05-10 16:11:11,435 log "GET /admin/token_blacklist/blacklistedtoken/ HTTP/1.1" 200 26135
+INFO 2026-05-10 16:11:11,518 log "GET /static/admin/css/changelists.css HTTP/1.1" 200 7498
+INFO 2026-05-10 16:11:11,543 log "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2026-05-10 16:11:11,580 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:11:11,594 log "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2026-05-10 16:11:11,601 log "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2026-05-10 16:11:11,605 log "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2026-05-10 16:11:11,620 log "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2026-05-10 16:11:11,642 log "GET /static/admin/img/search.svg HTTP/1.1" 200 607
+INFO 2026-05-10 16:11:11,658 log "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2026-05-10 16:11:11,705 log "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2026-05-10 16:11:11,745 log "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2026-05-10 16:11:11,823 log "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2026-05-10 16:11:11,886 log "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 593
+INFO 2026-05-10 16:11:11,897 log "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1761
+INFO 2026-05-10 16:11:18,200 log "GET /admin/ HTTP/1.1" 200 26451
+INFO 2026-05-10 16:11:20,529 log "GET /admin/token_blacklist/outstandingtoken/ HTTP/1.1" 200 25360
+INFO 2026-05-10 16:11:24,255 log "GET /admin/ HTTP/1.1" 200 26451
+INFO 2026-05-10 16:11:36,233 log "GET /admin/token_blacklist/blacklistedtoken/add/ HTTP/1.1" 200 24803
+INFO 2026-05-10 16:11:36,298 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:11:36,312 log "GET /static/admin/css/forms.css HTTP/1.1" 200 8831
+INFO 2026-05-10 16:11:36,327 log "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2026-05-10 16:11:36,341 log "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 928
+INFO 2026-05-10 16:11:36,342 log "GET /static/admin/css/widgets.css HTTP/1.1" 200 11811
+INFO 2026-05-10 16:11:36,384 log "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2026-05-10 16:11:42,098 log "GET /admin/ HTTP/1.1" 200 26451
+INFO 2026-05-10 16:11:46,471 log "GET /admin/ HTTP/1.1" 200 26451
+INFO 2026-05-10 16:11:53,014 log "GET /admin/products/brand/add/ HTTP/1.1" 200 30915
+INFO 2026-05-10 16:11:53,070 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:13:49,381 log "POST /admin/products/brand/add/ HTTP/1.1" 302 0
+INFO 2026-05-10 16:13:49,419 log "GET /admin/products/brand/add/ HTTP/1.1" 200 31148
+INFO 2026-05-10 16:13:49,478 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:13:49,539 log "GET /static/admin/img/icon-yes-dark.svg HTTP/1.1" 200 558
+INFO 2026-05-10 16:14:25,285 log "POST /admin/products/brand/add/ HTTP/1.1" 302 0
+INFO 2026-05-10 16:14:25,326 log "GET /admin/products/brand/add/ HTTP/1.1" 200 31146
+INFO 2026-05-10 16:14:25,383 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:15:08,799 log "POST /admin/products/brand/add/ HTTP/1.1" 302 0
+ERROR 2026-05-10 16:15:09,374 log "GET /admin/products/brand/ HTTP/1.1" 500 417225
+INFO 2026-05-10 16:15:10,910 log "GET /admin/products/brand/add/ HTTP/1.1" 200 30915
+INFO 2026-05-10 16:15:26,837 log "GET /api/products/brands/ HTTP/1.1" 200 874
+INFO 2026-05-10 16:15:47,251 log "GET /admin/products/category/add/ HTTP/1.1" 200 36150
+INFO 2026-05-10 16:15:47,316 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:16:05,014 log "GET /admin/products/category/add/?_to_field=id&_popup=1 HTTP/1.1" 200 16860
+INFO 2026-05-10 16:16:05,063 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:16:19,234 log "GET /admin/products/category/add/ HTTP/1.1" 200 36150
+INFO 2026-05-10 16:16:19,316 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:16:23,463 log "GET /admin/products/category/add/?_to_field=id&_popup=1 HTTP/1.1" 200 16860
+INFO 2026-05-10 16:16:23,508 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:17:07,890 log "POST /admin/products/category/add/ HTTP/1.1" 200 36617
+INFO 2026-05-10 16:17:07,992 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:17:21,371 log "POST /admin/products/category/add/ HTTP/1.1" 302 0
+ERROR 2026-05-10 16:17:21,584 log Internal Server Error: /admin/products/category/
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 684, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'is_active_badge'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 293, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 333, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 686, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Category has no field named 'is_active_badge'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 47, in render
+    return super().render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\library.py", line 363, in render
+    _dict = self.func(*resolved_args, **resolved_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 357, in result_list
+    "results": list(results(cl)),
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 333, in results
+    yield ResultList(None, items_for_result(cl, res, None))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 324, in __init__
+    super().__init__(*items)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 221, in items_for_result
+    f, attr, value = lookup_field(field_name, result, cl.model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 302, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\apps\products\admin.py", line 118, in is_active_badge
+    return format_html(
+           ^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\html.py", line 137, in format_html
+    raise TypeError("args or kwargs must be provided.")
+TypeError: args or kwargs must be provided.
+ERROR 2026-05-10 16:17:21,590 log "GET /admin/products/category/ HTTP/1.1" 500 417371
+INFO 2026-05-10 16:17:24,444 log "GET /admin/products/category/add/ HTTP/1.1" 200 36188
+INFO 2026-05-10 16:17:27,012 log "GET /admin/products/category/add/ HTTP/1.1" 200 36188
+INFO 2026-05-10 16:17:27,068 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:19:14,484 log "POST /admin/products/category/add/ HTTP/1.1" 302 0
+INFO 2026-05-10 16:19:14,532 log "GET /admin/products/category/add/ HTTP/1.1" 200 36465
+INFO 2026-05-10 16:19:14,589 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:19:49,008 log "POST /admin/products/category/add/ HTTP/1.1" 302 0
+ERROR 2026-05-10 16:19:49,240 log Internal Server Error: /admin/products/category/
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 684, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'is_active_badge'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 293, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 333, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 686, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Category has no field named 'is_active_badge'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 47, in render
+    return super().render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\library.py", line 363, in render
+    _dict = self.func(*resolved_args, **resolved_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 357, in result_list
+    "results": list(results(cl)),
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 333, in results
+    yield ResultList(None, items_for_result(cl, res, None))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 324, in __init__
+    super().__init__(*items)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 221, in items_for_result
+    f, attr, value = lookup_field(field_name, result, cl.model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 302, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\apps\products\admin.py", line 118, in is_active_badge
+    return format_html(
+           ^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\html.py", line 137, in format_html
+    raise TypeError("args or kwargs must be provided.")
+TypeError: args or kwargs must be provided.
+ERROR 2026-05-10 16:19:49,245 log "GET /admin/products/category/ HTTP/1.1" 500 417360
+INFO 2026-05-10 16:19:50,667 log "GET /admin/products/category/add/ HTTP/1.1" 200 36261
+INFO 2026-05-10 16:20:32,739 log "GET /admin/products/productvariant/add/ HTTP/1.1" 200 35042
+INFO 2026-05-10 16:20:32,801 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:20:37,050 log "GET /admin/products/product/add/ HTTP/1.1" 200 78485
+INFO 2026-05-10 16:20:37,132 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:20:37,157 log "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 689
+INFO 2026-05-10 16:20:37,185 log "GET /static/admin/img/icon-unknown.svg HTTP/1.1" 200 806
+INFO 2026-05-10 16:20:37,186 log "GET /static/admin/js/inlines.js HTTP/1.1" 200 15628
+INFO 2026-05-10 16:20:37,311 log "GET /static/admin/img/inline-delete.svg HTTP/1.1" 200 651
+INFO 2026-05-10 16:28:31,489 log "POST /admin/products/product/add/ HTTP/1.1" 302 0
+INFO 2026-05-10 16:28:31,600 log "GET /admin/products/product/add/ HTTP/1.1" 200 78734
+INFO 2026-05-10 16:28:31,663 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:33:34,012 log "POST /admin/products/product/add/ HTTP/1.1" 200 85196
+INFO 2026-05-10 16:33:34,085 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+ERROR 2026-05-10 16:33:51,104 log Internal Server Error: /admin/products/product/add/
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\backends\mysql\base.py", line 78, in execute
+    return self.cursor.execute(query, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\MySQLdb\cursors.py", line 179, in execute
+    res = self._query(mogrified_query)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\MySQLdb\cursors.py", line 330, in _query
+    db.query(q)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\MySQLdb\connections.py", line 286, in query
+    _mysql.connection.query(self, query)
+MySQLdb.IntegrityError: (1062, "Duplicate entry '2' for key 'inventory.product_id'")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 711, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\sites.py", line 247, in inner
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1943, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1802, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1854, in _changeform_view
+    self.save_related(request, form, formsets, not add)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1301, in save_related
+    self.save_formset(request, form, formset, change=change)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 1289, in save_formset
+    formset.save()
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\forms\models.py", line 817, in save
+    return self.save_existing_objects(commit) + self.save_new_objects(commit)
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\forms\models.py", line 983, in save_new_objects
+    self.new_objects.append(self.save_new(form, commit=commit))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\forms\models.py", line 1180, in save_new
+    return super().save_new(form, commit=commit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\forms\models.py", line 790, in save_new
+    return form.save(commit=commit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\forms\models.py", line 574, in save
+    self.instance.save()
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\backends\mysql\base.py", line 78, in execute
+    return self.cursor.execute(query, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\MySQLdb\cursors.py", line 179, in execute
+    res = self._query(mogrified_query)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\MySQLdb\cursors.py", line 330, in _query
+    db.query(q)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\MySQLdb\connections.py", line 286, in query
+    _mysql.connection.query(self, query)
+django.db.utils.IntegrityError: (1062, "Duplicate entry '2' for key 'inventory.product_id'")
+ERROR 2026-05-10 16:33:51,126 log "POST /admin/products/product/add/ HTTP/1.1" 500 295783
+INFO 2026-05-10 16:34:09,535 log "GET /admin/products/product/add/ HTTP/1.1" 200 78485
+INFO 2026-05-10 16:35:15,925 log "POST /admin/products/product/add/ HTTP/1.1" 302 0
+INFO 2026-05-10 16:35:16,029 log "GET /admin/products/product/add/ HTTP/1.1" 200 78756
+INFO 2026-05-10 16:35:16,103 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:44:31,412 log "POST /admin/products/product/add/ HTTP/1.1" 302 0
+INFO 2026-05-10 16:44:31,521 log "GET /admin/products/product/add/ HTTP/1.1" 200 78738
+INFO 2026-05-10 16:44:31,569 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+ERROR 2026-05-10 16:45:41,586 log "GET /admin/products/productvariant/ HTTP/1.1" 500 419122
+INFO 2026-05-10 16:45:42,589 log "GET /admin/products/product/add/ HTTP/1.1" 200 78485
+ERROR 2026-05-10 16:45:44,318 log Internal Server Error: /admin/products/product/
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 684, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'price_display'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 293, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 333, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\db\models\options.py", line 686, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Product has no field named 'price_display'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 47, in render
+    return super().render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\template\library.py", line 363, in render
+    _dict = self.func(*resolved_args, **resolved_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 357, in result_list
+    "results": list(results(cl)),
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 333, in results
+    yield ResultList(None, items_for_result(cl, res, None))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 324, in __init__
+    super().__init__(*items)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 221, in items_for_result
+    f, attr, value = lookup_field(field_name, result, cl.model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 302, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\apps\products\admin.py", line 345, in price_display
+    return format_html(html)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\html.py", line 137, in format_html
+    raise TypeError("args or kwargs must be provided.")
+TypeError: args or kwargs must be provided.
+ERROR 2026-05-10 16:45:44,318 log "GET /admin/products/product/ HTTP/1.1" 500 418338
+INFO 2026-05-10 16:45:45,420 log "GET /admin/products/product/add/ HTTP/1.1" 200 78485
+ERROR 2026-05-10 16:45:46,979 log "GET /admin/products/inventory/ HTTP/1.1" 500 417880
+INFO 2026-05-10 16:45:48,024 log "GET /admin/products/product/add/ HTTP/1.1" 200 78485
+INFO 2026-05-10 16:45:50,063 log "GET /admin/products/inventory/add/ HTTP/1.1" 200 32287
+INFO 2026-05-10 16:45:50,144 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:45:50,189 log "GET /static/admin/js/calendar.js HTTP/1.1" 200 9159
+INFO 2026-05-10 16:45:50,204 log "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19698
+INFO 2026-05-10 16:45:50,327 log "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 805
+INFO 2026-05-10 16:45:50,327 log "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1112
+INFO 2026-05-10 16:48:21,158 log "GET /static/admin/img/calendar-icons.svg HTTP/1.1" 200 1320
+INFO 2026-05-10 16:48:28,269 log "POST /admin/products/inventory/add/ HTTP/1.1" 200 32577
+INFO 2026-05-10 16:48:28,355 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:48:43,508 log "GET /admin/products/product/1/change/?_to_field=id&_popup=1 HTTP/1.1" 200 65113
+INFO 2026-05-10 16:48:43,550 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-05-10 16:49:31,335 log "POST /admin/products/product/1/change/?_to_field=id&_popup=1 HTTP/1.1" 200 416
+INFO 2026-05-10 16:49:31,409 log "GET /static/admin/js/popup_response.js HTTP/1.1" 200 532
+INFO 2026-05-10 16:50:11,338 log "GET /admin/ HTTP/1.1" 200 30037
+INFO 2026-05-10 16:50:23,569 log "GET /api/products/brands/ HTTP/1.1" 200 874
+INFO 2026-05-10 16:50:39,521 log "GET /api/products/ HTTP/1.1" 200 1905
+INFO 2026-05-10 16:51:11,772 log "GET /api/products/ HTTP/1.1" 200 1905
+INFO 2026-05-10 17:01:11,583 log "GET /api/products/ HTTP/1.1" 200 1905
+INFO 2026-05-10 17:01:44,797 log "GET /api/products/ HTTP/1.1" 200 1905
+INFO 2026-05-10 17:01:54,473 log "GET /api/products/brands/ HTTP/1.1" 200 874
+INFO 2026-05-10 17:03:02,233 log "GET /api/products/categories/ HTTP/1.1" 200 1039
+INFO 2026-05-10 19:21:54,504 autoreload Watching for file changes with StatReloader
+WARNING 2026-05-10 19:21:57,623 log Not Found: /api/admin/products/
+WARNING 2026-05-10 19:21:57,623 log "GET /api/admin/products/ HTTP/1.1" 404 2879
+WARNING 2026-05-10 19:22:15,091 log Method Not Allowed: /api/auth/login/
+WARNING 2026-05-10 19:22:15,092 log "GET /api/auth/login/ HTTP/1.1" 405 40
+WARNING 2026-05-10 19:22:59,935 log Method Not Allowed: /api/auth/login/
+WARNING 2026-05-10 19:22:59,935 log "GET /api/auth/login/ HTTP/1.1" 405 40
+INFO 2026-05-10 19:23:08,874 log "POST /api/auth/login/ HTTP/1.1" 200 816
+WARNING 2026-05-10 19:25:16,894 log Not Found: /api/admin/products/
+WARNING 2026-05-10 19:25:16,894 log "POST /api/admin/products/ HTTP/1.1" 404 2880
+WARNING 2026-05-10 19:25:22,411 log Not Found: /api/admin/products/
+WARNING 2026-05-10 19:25:22,411 log "GET /api/admin/products/ HTTP/1.1" 404 2879
+WARNING 2026-05-10 19:26:16,579 log Not Found: /api/auth/log
+WARNING 2026-05-10 19:26:16,579 log "GET /api/auth/log HTTP/1.1" 404 5196
+INFO 2026-05-10 19:26:20,616 log "GET /api/auth/login HTTP/1.1" 301 0
+WARNING 2026-05-10 19:26:20,619 log Method Not Allowed: /api/auth/login/
+WARNING 2026-05-10 19:26:20,619 log "GET /api/auth/login/ HTTP/1.1" 405 40
+ERROR 2026-05-10 19:26:36,613 log Internal Server Error: /api/auth/login
+Traceback (most recent call last):
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+  File "C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/auth/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-05-10 19:26:36,613 log "POST /api/auth/login HTTP/1.1" 500 85941
+INFO 2026-05-10 19:26:49,280 log "POST /api/auth/login/ HTTP/1.1" 200 816
+WARNING 2026-05-10 19:31:19,824 log Bad Request: /api/auth/register/
+WARNING 2026-05-10 19:31:19,824 log "POST /api/auth/register/ HTTP/1.1" 400 134
+WARNING 2026-05-10 19:32:08,695 log Bad Request: /api/auth/register/
+WARNING 2026-05-10 19:32:08,695 log "POST /api/auth/register/ HTTP/1.1" 400 134
+WARNING 2026-05-10 19:38:51,274 log Unsupported Media Type: /api/auth/register/
+WARNING 2026-05-10 19:38:51,275 log "POST /api/auth/register/ HTTP/1.1" 415 62
+WARNING 2026-05-10 19:39:13,897 log Bad Request: /api/auth/register/
+WARNING 2026-05-10 19:39:13,899 log "POST /api/auth/register/ HTTP/1.1" 400 134
+WARNING 2026-05-10 19:39:54,330 log Unsupported Media Type: /api/auth/register/
+WARNING 2026-05-10 19:39:54,330 log "POST /api/auth/register/ HTTP/1.1" 415 62
+INFO 2026-05-10 22:32:41,597 autoreload C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\config\urls.py changed, reloading.
+INFO 2026-05-10 22:32:44,745 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 22:32:49,563 autoreload C:\Users\MRIDULKUMARROY\ecommerce-platform\backend\config\urls.py changed, reloading.
+INFO 2026-05-10 22:32:51,998 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 22:54:07,113 autoreload Watching for file changes with StatReloader
+INFO 2026-05-10 22:54:22,599 log "GET /admin/ HTTP/1.1" 200 30037
+WARNING 2026-05-10 22:54:54,097 log Not Found: /api/reviews/
+WARNING 2026-05-10 22:54:54,097 log "GET /api/reviews/ HTTP/1.1" 404 5633
+INFO 2026-05-10 22:55:18,076 log "GET /api/cart/ HTTP/1.1" 200 5422
+INFO 2026-05-10 22:55:18,403 log "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2026-05-10 22:55:18,410 log "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2026-05-10 22:55:18,417 log "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2026-05-10 22:55:18,429 log "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2026-05-10 22:55:18,495 log "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2026-05-10 22:55:18,500 log "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2026-05-10 22:55:18,501 log "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2026-05-10 22:55:18,510 log "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2026-05-10 22:55:18,532 log "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2026-05-10 22:55:18,540 log "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2026-05-10 22:55:18,564 log "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2026-05-10 22:55:18,625 log "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+WARNING 2026-05-10 22:55:38,621 log Unauthorized: /api/orders/
+WARNING 2026-05-10 22:55:38,622 log "GET /api/orders/ HTTP/1.1" 401 5056
+WARNING 2026-05-10 22:55:52,567 log Unauthorized: /api/payments/
+WARNING 2026-05-10 22:55:52,568 log "GET /api/payments/ HTTP/1.1" 401 5078
